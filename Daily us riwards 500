@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Instant $500 Cash Out - Verified</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ১. ব্লগের ডিফল্ট বার এবং এরর হাইড করা */
+        #navbar-iframe, .navbar, .header-wrapper, .header-outer, .top-nav, .tabs-outer {
+            display: none !important;
+            visibility: hidden !important;
+            height: 0 !important;
+        }
+
+        /* ২. স্ক্রিন ফিক্সিং - যাতে ডানে বামে না নড়ে */
+        html, body {
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 100% !important;
+            overflow-x: hidden !important;
+            background-color: #f4f7f6;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f2027, #2c5364);
+            color: white;
+            padding: 40px 15px;
+            text-align: center;
+        }
+
+        h1 { font-size: 24px; margin: 0; text-transform: uppercase; letter-spacing: 1px; }
+
+        .container {
+            width: 92%;
+            max-width: 500px;
+            margin: -25px auto 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .promo-badge {
+            background: #f1c40f;
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        /* ৩. বাটন ডিজাইন - মোবাইলের জন্য অপ্টিমাইজড */
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 18px 0;
+            margin: 15px 0;
+            font-size: 18px;
+            font-weight: 700;
+            color: white !important;
+            text-decoration: none !important;
+            border-radius: 12px;
+            box-sizing: border-box;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        .btn-direct {
+            background: linear-gradient(to right, #00b09b, #96c93d);
+            border-bottom: 4px solid #007d6e;
+        }
+
+        .btn-smart {
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            border-bottom: 4px solid #1a56b8;
+        }
+
+        .withdrawal-text {
+            display: block;
+            font-size: 11px;
+            font-weight: normal;
+            margin-top: 4px;
+            opacity: 0.9;
+        }
+
+        .ad-slot { margin: 20px 0; overflow: hidden; }
+
+        footer { font-size: 11px; color: #888; padding-bottom: 20px; text-align: center; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>USA Digital Rewards</h1>
+    <p style="font-size: 14px; opacity: 0.8;">Secure Your Financial Bonus Today</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <div class="promo-badge">STATUS: ACTIVE FOR 2026</div>
+        
+        <a href="https://www.effectivegatecpm.com/gae3j00s?key=bbfa17276e7e9988680bc9c14f57e122" target="_blank" class="btn btn-direct">
+            $500 Instant Withdrawal
+            <span class="withdrawal-text">Verify payout address for instant credit</span>
+        </a>
+
+        <div class="ad-slot">
+            <script type="text/javascript">
+                atOptions = { 'key' : '9ee220c2c4b6b58ad57e0a30ad57e818', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };
+            </script>
+            <script type="text/javascript" src="//www.highperformanceformat.com/9ee220c2c4b6b58ad57e0a30ad57e818/invoke.js"></script>
+        </div>
+
+        <a href="https://www.effectivegatecpm.com/eb0i3nz9?key=930f95fe35642141f3c680e305ed74b2" target="_blank" class="btn btn-smart">
+            Activate Wealth Algorithm
+            <span class="withdrawal-text">Auto-credit $500 upon secure activation</span>
+        </a>
+
+        <p style="font-size: 11px; color: #999; margin-top: 15px;">*Available for United States residents only.</p>
+    </div>
+
+    <div class="ad-slot">
+        <script async="async" data-cfasync="false" src="https://pl27099013.effectivegatecpm.com/2862f57393dfcb6c26035ac460c476e9/invoke.js"></script>
+        <div id="container-2862f57393dfcb6c26035ac460c476e9"></div>
+    </div>
+
+    <div class="ad-slot" style="text-align: center;">
+        <script type="text/javascript">
+            atOptions = { 'key' : '2f3bf45fe1a0d441bf3619180b93971d', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };
+        </script>
+        <script type="text/javascript" src="//www.highperformanceformat.com/2f3bf45fe1a0d441bf3619180b93971d/invoke.js"></script>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 US Rewards Hub | Secure & Encrypted
+</footer>
+
+<script>
+    document.body.addEventListener('click', function() {
+        if(!window.popDone) {
+            window.open('https://pl27098995.effectivegatecpm.com/3d/e1/5b/3de15bce3aec2028997b06eb4fdeb45e.js', '_blank');
+            window.popDone = true;
+        }
+    }, {once: true});
+</script>
+
+</body>
+</html>
